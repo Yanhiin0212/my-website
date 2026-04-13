@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>工厂直供 - 定制加工 & 全品类产品</title>
+  <title>Factory Direct Supply - Custom Manufacturing & Full Range Products</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
   <script>
-    // Tailwind 配置
+    // Tailwind Configuration
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            primary: '#8A949E',   // 浅灰色主色
+            primary: '#8A949E', // 浅灰色主色调
             secondary: '#A0AEC0', // 浅灰色辅助色
-            dark: '#4A5568',      // 深灰文字
-            light: '#F7FAFC'      // 极浅背景
+            dark: '#4A5568', // 深灰色文字
+            light: '#F7FAFC' // 极浅灰色背景
           },
           fontFamily: {
             sans: ['Inter', 'system-ui', 'sans-serif']
@@ -41,7 +41,7 @@
       }
     }
 
-    /* 证书滚动动画 */
+    /* Trust Badge Scrolling Animation */
     @keyframes scroll {
       0% { transform: translateX(0); }
       100% { transform: translateX(-100%); }
@@ -52,555 +52,560 @@
   </style>
 </head>
 <body class="bg-light text-dark antialiased">
-<!-- 导航栏 -->
+<!-- Navigation (Shared Across All Pages) -->
 <header class="sticky top-0 z-50 bg-white shadow-md">
   <div class="container mx-auto px-4">
     <div class="flex justify-between items-center h-16">
       <!-- Logo -->
       <a href="index.html" class="text-xl font-bold text-primary flex items-center">
-        <i class="fa fa-industry mr-2"></i>工厂直供
+        <i class="fa fa-industry mr-2"></i>Factory Direct
       </a>
 
-      <!-- 桌面端导航 -->
+      <!-- Desktop Navigation -->
       <nav class="hidden md:flex space-x-8 font-medium">
-        <a href="index.html" class="text-primary border-b-2 border-primary px-1 py-2">首页</a>
-        <a href="product.html" class="hover:text-primary transition-colors">产品中心</a>
-        <a href="custom.html" class="hover:text-primary transition-colors">定制服务</a>
-        <a href="cases.html" class="hover:text-primary transition-colors">成功案例</a>
-        <a href="about.html" class="hover:text-primary transition-colors">关于我们</a>
-        <button onclick="openModal()" class="bg-secondary text-white px-4 py-2 rounded-md hover:bg-secondary/90 transition">立即咨询</button>
+        <a href="index.html" class="text-primary border-b-2 border-primary px-1 py-2">Home</a>
+        <a href="product.html" class="hover:text-primary transition-colors">Products</a>
+        <a href="custom.html" class="hover:text-primary transition-colors">Custom Services</a>
+        <a href="cases.html" class="hover:text-primary transition-colors">Case Studies</a>
+        <a href="about.html" class="hover:text-primary transition-colors">About Us</a>
+        <button onclick="openModal()" class="bg-secondary text-white px-4 py-2 rounded-md hover:bg-secondary/90 transition">Inquire Now</button>
       </nav>
 
-      <!-- 移动端菜单按钮 -->
+      <!-- Mobile Menu Button -->
       <button id="menuBtn" class="md:hidden text-xl">
         <i class="fa fa-bars"></i>
       </button>
     </div>
   </div>
 
-  <!-- 移动端导航 -->
+  <!-- Mobile Navigation -->
   <div id="mobileMenu" class="md:hidden hidden bg-white border-t">
     <div class="container mx-auto px-4 py-3 space-y-3">
-      <a href="index.html" class="block text-primary py-2">首页</a>
-      <a href="product.html" class="block py-2 hover:text-primary">产品中心</a>
-      <a href="custom.html" class="block py-2 hover:text-primary">定制服务</a>
-      <a href="cases.html" class="block py-2 hover:text-primary">成功案例</a>
-      <a href="about.html" class="block py-2 hover:text-primary">关于我们</a>
-      <button onclick="openModal()" class="w-full bg-secondary text-white py-2 rounded-md">立即咨询</button>
+      <a href="index.html" class="block text-primary py-2">Home</a>
+      <a href="product.html" class="block py-2 hover:text-primary">Products</a>
+      <a href="custom.html" class="block py-2 hover:text-primary">Custom Services</a>
+      <a href="cases.html" class="block py-2 hover:text-primary">Case Studies</a>
+      <a href="about.html" class="block py-2 hover:text-primary">About Us</a>
+      <button onclick="openModal()" class="w-full bg-secondary text-white py-2 rounded-md">Inquire Now</button>
     </div>
   </div>
 </header>
 
-<!-- ===================== 首页 ===================== -->
+<!-- ===================== Home Page Start ===================== -->
 <main id="homePage">
-  <!-- 横幅 -->
+  <!-- 1. Hero Banner -->
   <section class="relative h-[500px] md:h-[600px] bg-primary overflow-hidden">
     <div class="absolute inset-0 bg-[url('https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg')] bg-cover bg-center opacity-30"></div>
     <div class="relative container mx-auto px-4 h-full flex flex-col justify-center">
       <h1 class="text-white text-3xl md:text-5xl font-bold leading-tight mb-4">
-        工厂直供 · 全品类定制<br>
-        专业品质 · 跨境首选
+        Factory Direct Supply · Full Range Customization<br>
+        Professional Quality · Cross-Border Preferred
       </h1>
       <p class="text-white/90 text-lg md:text-xl mb-8 max-w-2xl">
-        10年生产经验 | 国际认证 | 快速交货 | 一站式解决方案
+        10 Years Manufacturing Experience | International Certification | Fast Delivery | One-Stop Solution
       </p>
       <div class="flex flex-wrap gap-4">
         <button onclick="openModal()" class="bg-secondary text-white px-6 py-3 rounded-md text-lg font-medium hover:bg-secondary/90 transition">
-          立即咨询 <i class="fa fa-arrow-right ml-2"></i>
+          Consult Now <i class="fa fa-arrow-right ml-2"></i>
         </button>
         <a href="product.html" class="bg-white/20 backdrop-blur-sm text-white px-6 py-3 rounded-md text-lg font-medium hover:bg-white/30 transition">
-          查看产品
+          View Products
         </a>
       </div>
     </div>
   </section>
 
-  <!-- 核心定位 -->
+  <!-- 2. Core Positioning Slogan -->
   <section class="py-12 bg-white">
     <div class="container mx-auto px-4 text-center">
-      <h2 class="text-2xl md:text-3xl font-bold mb-3">专注工业产品研发、生产与定制</h2>
-      <p class="text-gray-600 text-lg max-w-3xl mx-auto">为全球客户提供高性价比产品、专业定制方案、一站式采购服务，让生产更简单，合作更可靠</p>
+      <h2 class="text-2xl md:text-3xl font-bold mb-3">Specialized in R&D, Production & Customization of Industrial Products</h2>
+      <p class="text-gray-600 text-lg max-w-3xl mx-auto">Providing cost-effective products, professional customization solutions, and one-stop procurement services for global customers, making production easier and cooperation more reliable</p>
     </div>
   </section>
 
-  <!-- 产品分类 -->
+  <!-- 3. Full Category Quick Access -->
   <section class="py-14 bg-gray-50">
     <div class="container mx-auto px-4">
       <div class="text-center mb-10">
-        <h3 class="text-2xl font-bold mb-2">全品类快速入口</h3>
-        <p class="text-gray-500">覆盖全品类产品，一键直达</p>
+        <h3 class="text-2xl font-bold mb-2">Full Category Quick Access</h3>
+        <p class="text-gray-500">Covering full range of products, one-click direct purchase</p>
       </div>
       <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
         <a href="product.html?cat=1" class="bg-white p-6 rounded-lg shadow-sm text-center hover:shadow-md hover:text-primary transition">
           <i class="fa fa-cube text-3xl mb-3 text-primary"></i>
-          <h4>标准件</h4>
+          <h4>Standard Parts</h4>
         </a>
         <a href="product.html?cat=2" class="bg-white p-6 rounded-lg shadow-sm text-center hover:shadow-md hover:text-primary transition">
           <i class="fa fa-wrench text-3xl mb-3 text-primary"></i>
-          <h4>工具</h4>
+          <h4>Tools</h4>
         </a>
         <a href="product.html?cat=3" class="bg-white p-6 rounded-lg shadow-sm text-center hover:shadow-md hover:text-primary transition">
           <i class="fa fa-shield text-3xl mb-3 text-primary"></i>
-          <h4>防护用品</h4>
+          <h4>Protection</h4>
         </a>
         <a href="product.html?cat=4" class="bg-white p-6 rounded-lg shadow-sm text-center hover:shadow-md hover:text-primary transition">
           <i class="fa fa-cogs text-3xl mb-3 text-primary"></i>
-          <h4>机械设备</h4>
+          <h4>Machinery</h4>
         </a>
         <a href="product.html?cat=5" class="bg-white p-6 rounded-lg shadow-sm text-center hover:shadow-md hover:text-primary transition">
           <i class="fa fa-leaf text-3xl mb-3 text-primary"></i>
-          <h4>环保设备</h4>
+          <h4>Environmental</h4>
         </a>
         <a href="product.html?cat=6" class="bg-white p-6 rounded-lg shadow-sm text-center hover:shadow-md hover:text-primary transition">
           <i class="fa fa-plus-circle text-3xl mb-3 text-primary"></i>
-          <h4>更多分类</h4>
+          <h4>More Categories</h4>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- 实力认证 -->
+  <!-- 4. Trust Badge Scrolling Display -->
   <section class="py-10 bg-primary text-white overflow-hidden">
     <div class="container mx-auto px-4">
       <div class="text-center mb-6">
-        <h3 class="text-xl font-bold">实力认证 · 值得信赖</h3>
+        <h3 class="text-xl font-bold">Strength Certification · Trustworthy</h3>
       </div>
       <div class="relative w-full overflow-hidden">
         <div class="flex trust-scroll whitespace-nowrap">
           <div class="flex items-center space-x-12 px-4">
-            <span class="text-xl font-bold">ISO9001认证</span>
-            <span class="text-xl font-bold">CE认证</span>
-            <span class="text-xl font-bold">10000㎡工厂</span>
-            <span class="text-xl font-bold">50+研发团队</span>
-            <span class="text-xl font-bold">出口30+国家</span>
-            <span class="text-xl font-bold">SGS检测</span>
-            <span class="text-xl font-bold">24小时响应</span>
+            <span class="text-xl font-bold">ISO9001 Certified</span>
+            <span class="text-xl font-bold">CE Certified</span>
+            <span class="text-xl font-bold">10,000㎡ Factory</span>
+            <span class="text-xl font-bold">50+ R&D Team</span>
+            <span class="text-xl font-bold">Export to 30+ Countries</span>
+            <span class="text-xl font-bold">SGS Tested</span>
+            <span class="text-xl font-bold">24H Response</span>
           </div>
           <div class="flex items-center space-x-12 px-4">
-            <span class="text-xl font-bold">ISO9001认证</span>
-            <span class="text-xl font-bold">CE认证</span>
-            <span class="text-xl font-bold">10000㎡工厂</span>
-            <span class="text-xl font-bold">50+研发团队</span>
-            <span class="text-xl font-bold">出口30+国家</span>
-            <span class="text-xl font-bold">SGS检测</span>
-            <span class="text-xl font-bold">24小时响应</span>
+            <span class="text-xl font-bold">ISO9001 Certified</span>
+            <span class="text-xl font-bold">CE Certified</span>
+            <span class="text-xl font-bold">10,000㎡ Factory</span>
+            <span class="text-xl font-bold">50+ R&D Team</span>
+            <span class="text-xl font-bold">Export to 30+ Countries</span>
+            <span class="text-xl font-bold">SGS Tested</span>
+            <span class="text-xl font-bold">24H Response</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 定制服务 -->
+  <!-- 5. Custom Service Section -->
   <section class="py-16 bg-white">
     <div class="container mx-auto px-4">
       <div class="flex flex-col md:flex-row items-center gap-10">
         <div class="md:w-1/2">
-          <h3 class="text-3xl font-bold mb-4 text-primary">专业定制服务</h3>
-          <p class="text-gray-600 mb-6 text-lg">支持来图来样定制、功能定制、包装定制、LOGO定制，满足不同客户个性化需求，支持小批量订单</p>
+          <h3 class="text-3xl font-bold mb-4 text-primary">Professional Customization Services</h3>
+          <p class="text-gray-600 mb-6 text-lg">Support customization based on drawings/samples, function customization, packaging customization, LOGO customization, meeting personalized needs of different customers, even for small batches</p>
           <ul class="space-y-3 mb-8">
-            <li class="flex items-start"><i class="fa fa-check-circle text-primary mt-1 mr-2"></i> 设计研发团队一对一服务</li>
-            <li class="flex items-start"><i class="fa fa-check-circle text-primary mt-1 mr-2"></i> 3天出样，7天交货</li>
-            <li class="flex items-start"><i class="fa fa-check-circle text-primary mt-1 mr-2"></i> 支持OEM/ODM/OBM全模式</li>
+            <li class="flex items-start"><i class="fa fa-check-circle text-primary mt-1 mr-2"></i> One-on-one service from design and R&D team</li>
+            <li class="flex items-start"><i class="fa fa-check-circle text-primary mt-1 mr-2"></i> Sample in 3 days, delivery in 7 days</li>
+            <li class="flex items-start"><i class="fa fa-check-circle text-primary mt-1 mr-2"></i> Support OEM/ODM/OBM full modes</li>
           </ul>
-          <a href="custom.html" class="bg-primary text-white px-6 py-3 rounded-md inline-block hover:bg-primary/90 transition">了解定制详情</a>
+          <a href="custom.html" class="bg-primary text-white px-6 py-3 rounded-md inline-block hover:bg-primary/90 transition">Learn Custom Details</a>
         </div>
         <div class="md:w-1/2">
-          <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="定制服务" class="rounded-xl shadow-lg w-full">
+          <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="Customization Service" class="rounded-xl shadow-lg w-full">
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 客户评价 -->
+  <!-- 6. Customer Feedback -->
   <section class="py-16 bg-gray-50">
     <div class="container mx-auto px-4">
       <div class="text-center mb-10">
-        <h3 class="text-2xl font-bold mb-2">真实客户评价</h3>
-        <p class="text-gray-500">全球1000+企业的信赖之选</p>
+        <h3 class="text-2xl font-bold mb-2">Genuine Customer Feedback</h3>
+        <p class="text-gray-500">Trusted by 1000+ enterprises worldwide</p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div class="bg-white p-6 rounded-xl shadow-sm">
           <div class="text-yellow-400 mb-3">
             <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
           </div>
-          <p class="text-gray-600 mb-4">"合作3年，产品质量稳定，交货准时，定制服务非常专业，是我们长期优质供应商。"</p>
-          <div class="font-medium">— 欧洲贸易商</div>
+          <p class="text-gray-600 mb-4">"Cooperated for 3 years, stable product quality, on-time delivery, very professional customization service, a long-term high-quality supplier for us."</p>
+          <div class="font-medium">— European Trader</div>
         </div>
         <div class="bg-white p-6 rounded-xl shadow-sm">
           <div class="text-yellow-400 mb-3">
             <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
           </div>
-          <p class="text-gray-600 mb-4">"工厂实力强，响应速度快，小批量定制合作完美，强烈推荐！"</p>
-          <div class="font-medium">— 国内品牌商</div>
+          <p class="text-gray-600 mb-4">"Strong factory strength, fast response speed, perfect cooperation for small batch customization, highly recommended!"</p>
+          <div class="font-medium">— Domestic Brand</div>
         </div>
         <div class="bg-white p-6 rounded-xl shadow-sm">
           <div class="text-yellow-400 mb-3">
             <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-o"></i>
           </div>
-          <p class="text-gray-600 mb-4">"资质齐全，出口无忧，完善的售后体系，合作流程非常顺畅。"</p>
-          <div class="font-medium">— 东南亚经销商</div>
+          <p class="text-gray-600 mb-4">"Complete qualifications, worry-free export, perfect after-sales system, very smooth cooperation process."</p>
+          <div class="font-medium">— Southeast Asian Distributor</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 核心优势 -->
+  <!-- 7. Core Advantages -->
   <section class="py-16 bg-white">
     <div class="container mx-auto px-4">
       <div class="text-center mb-10">
-        <h3 class="text-2xl font-bold mb-2">我们的核心优势</h3>
-        <p class="text-gray-500">选择我们，就是选择专业与可靠</p>
+        <h3 class="text-2xl font-bold mb-2">Our Core Advantages</h3>
+        <p class="text-gray-500">Choosing us means choosing professionalism and reliability</p>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         <div class="p-6 text-center bg-gray-50 rounded-xl hover:shadow-md transition">
           <i class="fa fa-industry text-4xl text-primary mb-4"></i>
-          <h4 class="text-xl font-bold mb-2">工厂直供</h4>
-          <p class="text-gray-600">无中间商，价格优势明显，全程品质管控</p>
+          <h4 class="text-xl font-bold mb-2">Factory Direct</h4>
+          <p class="text-gray-600">No middlemen, obvious price advantage, full quality control</p>
         </div>
         <div class="p-6 text-center bg-gray-50 rounded-xl hover:shadow-md transition">
           <i class="fa fa-truck text-4xl text-primary mb-4"></i>
-          <h4 class="text-xl font-bold mb-2">快速交货</h4>
-          <p class="text-gray-600">标准化生产流程，急单优先处理</p>
+          <h4 class="text-xl font-bold mb-2">Fast Delivery</h4>
+          <p class="text-gray-600">Standardized production process, priority processing for urgent orders</p>
         </div>
         <div class="p-6 text-center bg-gray-50 rounded-xl hover:shadow-md transition">
           <i class="fa fa-certificate text-4xl text-primary mb-4"></i>
-          <h4 class="text-xl font-bold mb-2">资质齐全</h4>
-          <p class="text-gray-600">齐全国际认证，符合全球出口标准</p>
+          <h4 class="text-xl font-bold mb-2">Complete Certifications</h4>
+          <p class="text-gray-600">Full international certifications, meeting global export standards</p>
         </div>
         <div class="p-6 text-center bg-gray-50 rounded-xl hover:shadow-md transition">
           <i class="fa fa-comments text-4xl text-primary mb-4"></i>
-          <h4 class="text-xl font-bold mb-2">一对一服务</h4>
-          <p class="text-gray-600">专业团队全程跟进，全面售前售后支持</p>
+          <h4 class="text-xl font-bold mb-2">One-on-One Service</h4>
+          <p class="text-gray-600">Professional team follow-up throughout, comprehensive pre-sales and after-sales support</p>
         </div>
       </div>
     </div>
   </section>
 </main>
+<!-- ===================== Home Page End ===================== -->
 
-<!-- ===================== 产品中心 ===================== -->
+<!-- ===================== Product Center Start ===================== -->
 <main id="productPage" class="hidden py-12 container mx-auto px-4">
   <div class="mb-8">
-    <h2 class="text-2xl font-bold mb-2">产品中心</h2>
-    <p class="text-gray-500">全品类产品，支持筛选</p>
+    <h2 class="text-2xl font-bold mb-2">Product Center</h2>
+    <p class="text-gray-500">Full range of products with filter options</p>
   </div>
 
-  <!-- 筛选栏 -->
+  <!-- Filter Bar -->
   <div class="bg-white p-4 rounded-lg shadow-sm mb-8 flex flex-wrap gap-3">
-    <button class="px-4 py-2 bg-primary text-white rounded-md">全部产品</button>
-    <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-md">标准件</button>
-    <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-md">工具</button>
-    <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-md">防护用品</button>
-    <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-md">机械设备</button>
-    <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-md">价格：0-99美元</button>
-    <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-md">价格：100美元以上</button>
+    <button class="px-4 py-2 bg-primary text-white rounded-md">All Products</button>
+    <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-md">Standard Parts</button>
+    <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-md">Tools</button>
+    <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-md">Protection</button>
+    <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-md">Machinery</button>
+    <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-md">Price: 0-99 USD</button>
+    <button class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-md">Price: 100+ USD</button>
   </div>
 
-  <!-- 产品列表 -->
+  <!-- Product List -->
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
     <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
-      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="产品" class="w-full h-48 object-cover">
+      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="Product" class="w-full h-48 object-cover">
       <div class="p-4">
-        <h4 class="font-bold text-lg mb-1">标准件产品A</h4>
-        <p class="text-gray-500 text-sm mb-3">高强度、耐腐蚀，适用于多种场景</p>
+        <h4 class="font-bold text-lg mb-1">Standard Part Product A</h4>
+        <p class="text-gray-500 text-sm mb-3">High strength, corrosion resistant, suitable for various scenarios</p>
         <div class="flex justify-between items-center">
           <span class="text-primary font-bold">$99.00</span>
-          <button onclick="openModal()" class="text-sm bg-secondary/10 text-secondary px-3 py-1 rounded">立即咨询</button>
+          <button onclick="openModal()" class="text-sm bg-secondary/10 text-secondary px-3 py-1 rounded">Inquire Now</button>
         </div>
       </div>
     </div>
     <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
-      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="产品" class="w-full h-48 object-cover">
+      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="Product" class="w-full h-48 object-cover">
       <div class="p-4">
-        <h4 class="font-bold text-lg mb-1">工具产品B</h4>
-        <p class="text-gray-500 text-sm mb-3">工业级品质，耐用高效</p>
+        <h4 class="font-bold text-lg mb-1">Tool Product B</h4>
+        <p class="text-gray-500 text-sm mb-3">Industrial grade quality, durable and efficient</p>
         <div class="flex justify-between items-center">
           <span class="text-primary font-bold">$129.00</span>
-          <button onclick="openModal()" class="text-sm bg-secondary/10 text-secondary px-3 py-1 rounded">立即咨询</button>
+          <button onclick="openModal()" class="text-sm bg-secondary/10 text-secondary px-3 py-1 rounded">Inquire Now</button>
         </div>
       </div>
     </div>
     <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
-      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="产品" class="w-full h-48 object-cover">
+      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="Product" class="w-full h-48 object-cover">
       <div class="p-4">
-        <h4 class="font-bold text-lg mb-1">防护产品C</h4>
-        <p class="text-gray-500 text-sm mb-3">安全认证，防护性能强</p>
+        <h4 class="font-bold text-lg mb-1">Protection Product C</h4>
+        <p class="text-gray-500 text-sm mb-3">Safety certified, strong protective performance</p>
         <div class="flex justify-between items-center">
           <span class="text-primary font-bold">$89.00</span>
-          <button onclick="openModal()" class="text-sm bg-secondary/10 text-secondary px-3 py-1 rounded">立即咨询</button>
+          <button onclick="openModal()" class="text-sm bg-secondary/10 text-secondary px-3 py-1 rounded">Inquire Now</button>
         </div>
       </div>
     </div>
     <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
-      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="产品" class="w-full h-48 object-cover">
+      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="Product" class="w-full h-48 object-cover">
       <div class="p-4">
-        <h4 class="font-bold text-lg mb-1">机械产品D</h4>
-        <p class="text-gray-500 text-sm mb-3">精密加工，运行稳定</p>
+        <h4 class="font-bold text-lg mb-1">Machinery Product D</h4>
+        <p class="text-gray-500 text-sm mb-3">Precision processing, stable operation</p>
         <div class="flex justify-between items-center">
           <span class="text-primary font-bold">$299.00</span>
-          <button onclick="openModal()" class="text-sm bg-secondary/10 text-secondary px-3 py-1 rounded">立即咨询</button>
+          <button onclick="openModal()" class="text-sm bg-secondary/10 text-secondary px-3 py-1 rounded">Inquire Now</button>
         </div>
       </div>
     </div>
   </div>
 </main>
+<!-- ===================== Product Center End ===================== -->
 
-<!-- ===================== 定制服务 ===================== -->
+<!-- ===================== Custom Services Start ===================== -->
 <main id="customPage" class="hidden py-12 container mx-auto px-4">
   <div class="mb-8">
-    <h2 class="text-2xl font-bold mb-2">定制服务</h2>
-    <p class="text-gray-500">专业定制方案，满足个性化需求</p>
+    <h2 class="text-2xl font-bold mb-2">Customization Services</h2>
+    <p class="text-gray-500">Professional customization solutions to meet personalized needs</p>
   </div>
 
-  <!-- 定制范围 -->
+  <!-- Customization Scope -->
   <div class="bg-white p-6 rounded-lg shadow-sm mb-8">
-    <h3 class="text-xl font-bold mb-4">定制范围</h3>
+    <h3 class="text-xl font-bold mb-4">Customization Scope</h3>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-      <div class="flex items-start"><i class="fa fa-check text-primary mt-1 mr-2"></i><p>尺寸定制：根据需求定制不同规格尺寸</p></div>
-      <div class="flex items-start"><i class="fa fa-check text-primary mt-1 mr-2"></i><p>材质定制：支持多种材质选择</p></div>
-      <div class="flex items-start"><i class="fa fa-check text-primary mt-1 mr-2"></i><p>LOGO定制：丝印、激光、压铸等工艺</p></div>
-      <div class="flex items-start"><i class="fa fa-check text-primary mt-1 mr-2"></i><p>包装定制：独立包装、礼盒包装等</p></div>
-      <div class="flex items-start"><i class="fa fa-check text-primary mt-1 mr-2"></i><p>功能定制：根据使用场景定制功能</p></div>
-      <div class="flex items-start"><i class="fa fa-check text-primary mt-1 mr-2"></i><p>外观定制：颜色、形状、结构定制</p></div>
+      <div class="flex items-start"><i class="fa fa-check text-primary mt-1 mr-2"></i><p>Size Customization: Customize different specifications and sizes according to requirements</p></div>
+      <div class="flex items-start"><i class="fa fa-check text-primary mt-1 mr-2"></i><p>Material Customization: Support multiple material options</p></div>
+      <div class="flex items-start"><i class="fa fa-check text-primary mt-1 mr-2"></i><p>LOGO Customization: Silk screen, laser, die casting and other processes</p></div>
+      <div class="flex items-start"><i class="fa fa-check text-primary mt-1 mr-2"></i><p>Packaging Customization: Individual packaging, gift box packaging, etc.</p></div>
+      <div class="flex items-start"><i class="fa fa-check text-primary mt-1 mr-2"></i><p>Function Customization: Customize functions according to usage scenarios</p></div>
+      <div class="flex items-start"><i class="fa fa-check text-primary mt-1 mr-2"></i><p>Appearance Customization: Color, shape, structure customization</p></div>
     </div>
   </div>
 
-  <!-- 定制案例 -->
+  <!-- Customization Cases -->
   <div class="mb-8">
-    <h3 class="text-xl font-bold mb-4">定制案例</h3>
+    <h3 class="text-xl font-bold mb-4">Customization Cases</h3>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
       <div class="bg-white rounded-lg overflow-hidden shadow-sm">
-        <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="定制案例" class="w-full h-48 object-cover">
+        <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="Customization Case" class="w-full h-48 object-cover">
         <div class="p-4">
-          <h4 class="font-bold">欧洲客户工具套装定制</h4>
+          <h4 class="font-bold">Tool Set Customization for European Client</h4>
         </div>
       </div>
       <div class="bg-white rounded-lg overflow-hidden shadow-sm">
-        <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="定制案例" class="w-full h-48 object-cover">
+        <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="Customization Case" class="w-full h-48 object-cover">
         <div class="p-4">
-          <h4 class="font-bold">国内品牌防护产品定制</h4>
+          <h4 class="font-bold">Protection Product Customization for Domestic Brand</h4>
         </div>
       </div>
       <div class="bg-white rounded-lg overflow-hidden shadow-sm">
-        <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="定制案例" class="w-full h-48 object-cover">
+        <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="Customization Case" class="w-full h-48 object-cover">
         <div class="p-4">
-          <h4 class="font-bold">东南亚机械配件定制</h4>
+          <h4 class="font-bold">Mechanical Parts Customization for Southeast Asia</h4>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- 常见问题 -->
+  <!-- FAQ -->
   <div class="bg-white p-6 rounded-lg shadow-sm mb-8">
-    <h3 class="text-xl font-bold mb-4">常见问题</h3>
+    <h3 class="text-xl font-bold mb-4">Frequently Asked Questions (FAQ)</h3>
     <div class="space-y-4">
       <div>
-        <h4 class="font-bold">Q：起订量是多少？</h4>
-        <p class="text-gray-600">A：根据产品不同起订量不同，支持小批量试单。</p>
+        <h4 class="font-bold">Q: What is the minimum order quantity (MOQ)?</h4>
+        <p class="text-gray-600">A: MOQ varies by product, small batch trial orders are supported.</p>
       </div>
       <div>
-        <h4 class="font-bold">Q：打样需要多久？</h4>
-        <p class="text-gray-600">A：常规产品3-5天出样。</p>
+        <h4 class="font-bold">Q: How long does sampling take?</h4>
+        <p class="text-gray-600">A: Samples for regular products are available in 3-5 days.</p>
       </div>
       <div>
-        <h4 class="font-bold">Q：支持来图来样定制吗？</h4>
-        <p class="text-gray-600">A：支持，提供图纸或样品即可一对一设计。</p>
+        <h4 class="font-bold">Q: Do you support customization based on drawings/samples?</h4>
+        <p class="text-gray-600">A: Yes, one-on-one design is available with drawings or samples provided.</p>
       </div>
     </div>
   </div>
 
-  <!-- 咨询入口 -->
+  <!-- Consultation Entry -->
   <div class="text-center py-6">
-    <button onclick="openModal()" class="bg-primary text-white px-6 py-3 rounded-md text-lg">立即咨询定制方案</button>
+    <button onclick="openModal()" class="bg-primary text-white px-6 py-3 rounded-md text-lg">Inquire Customization Solution Now</button>
   </div>
 </main>
+<!-- ===================== Custom Services End ===================== -->
 
-<!-- ===================== 成功案例 ===================== -->
+<!-- ===================== Case Studies Start ===================== -->
 <main id="casesPage" class="hidden py-12 container mx-auto px-4">
   <div class="mb-8">
-    <h2 class="text-2xl font-bold mb-2">成功案例</h2>
-    <p class="text-gray-500">精选真实合作案例，实力看得见</p>
+    <h2 class="text-2xl font-bold mb-2">Case Studies</h2>
+    <p class="text-gray-500">Selected real cooperation cases, strength visible</p>
   </div>
 
-  <!-- 筛选 -->
+  <!-- Filter -->
   <div class="flex flex-wrap gap-3 mb-8">
-    <button class="px-4 py-2 bg-primary text-white rounded-md">全部案例</button>
-    <button class="px-4 py-2 bg-gray-100 rounded-md">国内客户</button>
-    <button class="px-4 py-2 bg-gray-100 rounded-md">海外客户</button>
-    <button class="px-4 py-2 bg-gray-100 rounded-md">标准产品</button>
-    <button class="px-4 py-2 bg-gray-100 rounded-md">定制产品</button>
+    <button class="px-4 py-2 bg-primary text-white rounded-md">All Cases</button>
+    <button class="px-4 py-2 bg-gray-100 rounded-md">Domestic Clients</button>
+    <button class="px-4 py-2 bg-gray-100 rounded-md">Overseas Clients</button>
+    <button class="px-4 py-2 bg-gray-100 rounded-md">Standard Products</button>
+    <button class="px-4 py-2 bg-gray-100 rounded-md">Custom Products</button>
   </div>
 
-  <!-- 案例列表 -->
+  <!-- Case List -->
   <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
     <div class="bg-white rounded-lg overflow-hidden shadow-sm">
-      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="案例" class="w-full h-48 object-cover">
+      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="Case" class="w-full h-48 object-cover">
       <div class="p-4">
-        <span class="text-xs bg-blue-100 text-blue-600 px-2 py-1 rounded">欧洲客户</span>
-        <h4 class="font-bold text-lg mt-2">工业标准件大批量供应</h4>
-        <p class="text-gray-500 text-sm mt-2">合作时间：2023年 - 至今</p>
+        <span class="text-xs bg-blue-100 text-blue-600 px-2 py-1 rounded">European Client</span>
+        <h4 class="font-bold text-lg mt-2">Bulk Supply of Industrial Standard Parts</h4>
+        <p class="text-gray-500 text-sm mt-2">Cooperation Period: 2023 - Present</p>
       </div>
     </div>
     <div class="bg-white rounded-lg overflow-hidden shadow-sm">
-      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="案例" class="w-full h-48 object-cover">
+      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="Case" class="w-full h-48 object-cover">
       <div class="p-4">
-        <span class="text-xs bg-green-100 text-green-600 px-2 py-1 rounded">国内品牌</span>
-        <h4 class="font-bold text-lg mt-2">全套工具定制解决方案</h4>
-        <p class="text-gray-500 text-sm mt-2">合作时间：2022年 - 至今</p>
+        <span class="text-xs bg-green-100 text-green-600 px-2 py-1 rounded">Domestic Brand</span>
+        <h4 class="font-bold text-lg mt-2">Full Set of Tool Customization Solutions</h4>
+        <p class="text-gray-500 text-sm mt-2">Cooperation Period: 2022 - Present</p>
       </div>
     </div>
     <div class="bg-white rounded-lg overflow-hidden shadow-sm">
-      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="案例" class="w-full h-48 object-cover">
+      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="Case" class="w-full h-48 object-cover">
       <div class="p-4">
-        <span class="text-xs bg-orange-100 text-orange-600 px-2 py-1 rounded">东南亚</span>
-        <h4 class="font-bold text-lg mt-2">防护用品长期供应</h4>
-        <p class="text-gray-500 text-sm mt-2">合作时间：2021年 - 至今</p>
+        <span class="text-xs bg-orange-100 text-orange-600 px-2 py-1 rounded">Southeast Asia</span>
+        <h4 class="font-bold text-lg mt-2">Long-term Supply of Protective Equipment</h4>
+        <p class="text-gray-500 text-sm mt-2">Cooperation Period: 2021 - Present</p>
       </div>
     </div>
   </div>
 
-  <!-- 客户评价汇总 -->
+  <!-- Customer Review Summary -->
   <div class="bg-white p-6 rounded-lg shadow-sm">
-    <h3 class="text-xl font-bold mb-4">客户评价汇总</h3>
+    <h3 class="text-xl font-bold mb-4">Customer Review Summary</h3>
     <div class="space-y-3">
-      <p class="text-gray-600">✅ 98%客户愿意长期合作</p>
-      <p class="text-gray-600">✅ 95%客户对交货时间满意</p>
-      <p class="text-gray-600">✅ 97%客户高度认可产品质量</p>
-      <p class="text-gray-600">✅ 100%客户好评定制服务</p>
+      <p class="text-gray-600">✅ 98% of customers are willing to cooperate long-term</p>
+      <p class="text-gray-600">✅ 95% of customers are satisfied with delivery time</p>
+      <p class="text-gray-600">✅ 97% of customers highly recognize product quality</p>
+      <p class="text-gray-600">✅ 100% of customers praise customization services</p>
     </div>
     <div class="mt-6">
-      <button onclick="openModal()" class="bg-secondary text-white px-5 py-2 rounded-md">咨询合作案例</button>
+      <button onclick="openModal()" class="bg-secondary text-white px-5 py-2 rounded-md">Inquire About Cooperation Cases</button>
     </div>
   </div>
 </main>
+<!-- ===================== Case Studies End ===================== -->
 
-<!-- ===================== 关于我们 ===================== -->
+<!-- ===================== About Us Start ===================== -->
 <main id="aboutPage" class="hidden py-12 container mx-auto px-4">
   <div class="mb-8">
-    <h2 class="text-2xl font-bold mb-2">关于我们</h2>
-    <p class="text-gray-500">工厂实力 · 专业认证 · 跨境优势</p>
+    <h2 class="text-2xl font-bold mb-2">About Us</h2>
+    <p class="text-gray-500">Factory Strength · Professional Certification · Cross-Border Advantages</p>
   </div>
 
   <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mb-8">
     <div>
-      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="工厂实力" class="rounded-lg shadow-sm w-full">
+      <img src="https://sc04.alicdn.com/kf/H879718e1d7de4b51912756933d2738edA/239142428/H879718e1d7de4b51912756933d2738edA.jpg" alt="Factory Strength" class="rounded-lg shadow-sm w-full">
     </div>
     <div>
-      <h3 class="text-xl font-bold mb-3">工厂简介</h3>
-      <p class="text-gray-600 mb-4">成立于2014年，占地面积10000平方米，是一家集研发、生产、销售、服务于一体的现代化制造企业，专注工业产品领域10余年。</p>
+      <h3 class="text-xl font-bold mb-3">Factory Background</h3>
+      <p class="text-gray-600 mb-4">Founded in 2014, covering an area of 10,000 square meters, we are a modern manufacturing enterprise integrating R&D, production, sales and service, focusing on the industrial products field for more than 10 years.</p>
       
-      <h3 class="text-xl font-bold mb-3 mt-6">工厂实力</h3>
+      <h3 class="text-xl font-bold mb-3 mt-6">Factory Strength</h3>
       <ul class="space-y-2 text-gray-600">
-        <li>• 现代化生产车间</li>
-        <li>• 自动化生产设备</li>
-        <li>• 50+专业研发技术团队</li>
-        <li>• 日产量10万+件</li>
+        <li>• Modern production workshop</li>
+        <li>• Automated production equipment</li>
+        <li>• 50+ professional R&D and technical team</li>
+        <li>• Daily output of 100,000+ pieces</li>
       </ul>
     </div>
   </div>
 
-  <!-- 跨境优势 + 认证 -->
+  <!-- Cross-Border Advantages + Certifications -->
   <div class="bg-white p-6 rounded-lg shadow-sm mb-8">
-    <h3 class="text-xl font-bold mb-4">跨境优势 & 认证资质</h3>
+    <h3 class="text-xl font-bold mb-4">Cross-Border Advantages & Certification Qualifications</h3>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
       <div>
-        <h4 class="font-bold mb-2">跨境优势</h4>
+        <h4 class="font-bold mb-2">Cross-Border Advantages</h4>
         <ul class="space-y-1 text-gray-600">
-          <li>• 专业出口团队</li>
-          <li>• 全球物流体系</li>
-          <li>• 一站式报关清关</li>
-          <li>• 多语言服务支持</li>
+          <li>• Professional export team</li>
+          <li>• Global logistics system</li>
+          <li>• One-stop customs declaration and clearance</li>
+          <li>• Multi-language service support</li>
         </ul>
       </div>
       <div>
-        <h4 class="font-bold mb-2">认证资质</h4>
+        <h4 class="font-bold mb-2">Certification Qualifications</h4>
         <ul class="space-y-1 text-gray-600">
-          <li>• ISO9001质量管理体系</li>
-          <li>• CE认证</li>
-          <li>• SGS检测认证</li>
-          <li>• FCC / ROHS等国际认证</li>
+          <li>• ISO9001 Quality Management System</li>
+          <li>• CE Certification</li>
+          <li>• SGS Testing Certification</li>
+          <li>• FCC / ROHS and other international certifications</li>
         </ul>
       </div>
     </div>
   </div>
 
-  <!-- 常见问题 -->
+  <!-- FAQ -->
   <div class="bg-white p-6 rounded-lg shadow-sm mb-8">
-    <h3 class="text-xl font-bold mb-4">常见问题</h3>
+    <h3 class="text-xl font-bold mb-4">Frequently Asked Questions</h3>
     <div class="space-y-3">
-      <div><p class="font-bold">Q：工厂位于哪里？</p><p class="text-gray-600">A：中国·生产基地，欢迎实地考察。</p></div>
-      <div><p class="font-bold">Q：支持验厂吗？</p><p class="text-gray-600">A：支持，可提前预约视频验厂或上门验厂。</p></div>
-      <div><p class="font-bold">Q：合作流程是什么？</p><p class="text-gray-600">A：咨询 → 报价 → 打样 → 合同 → 生产 → 交货 → 售后。</p></div>
+      <div><p class="font-bold">Q: Where is the factory located?</p><p class="text-gray-600">A: China · Production Base, factory visits are welcome.</p></div>
+      <div><p class="font-bold">Q: Do you support factory inspection?</p><p class="text-gray-600">A: Yes, video factory inspection or on-site inspection can be scheduled in advance.</p></div>
+      <div><p class="font-bold">Q: What is the cooperation process?</p><p class="text-gray-600">A: Consultation → Quotation → Sampling → Contract → Production → Delivery → After-sales.</p></div>
     </div>
   </div>
 
-  <!-- 咨询通道 -->
+  <!-- Consultation Path -->
   <div class="text-center py-4">
-    <button onclick="openModal()" class="bg-primary text-white px-6 py-3 rounded-md text-lg">立即咨询</button>
+    <button onclick="openModal()" class="bg-primary text-white px-6 py-3 rounded-md text-lg">Consult Now</button>
   </div>
 </main>
+<!-- ===================== About Us End ===================== -->
 
-<!-- 咨询弹窗 -->
+<!-- Inquiry Modal -->
 <div id="modal" class="fixed inset-0 bg-black/50 z-50 hidden flex items-center justify-center px-4">
   <div class="bg-white w-full max-w-md rounded-xl p-6 relative">
     <button onclick="closeModal()" class="absolute right-4 top-4 text-xl text-gray-400 hover:text-gray-600"><i class="fa fa-times"></i></button>
-    <h3 class="text-xl font-bold text-center mb-4">立即咨询</h3>
+    <h3 class="text-xl font-bold text-center mb-4">Inquire Now</h3>
     <form class="space-y-4">
-      <input type="text" placeholder="您的姓名" class="w-full border border-gray-200 px-4 py-2 rounded-md">
-      <input type="tel" placeholder="电话/微信" class="w-full border border-gray-200 px-4 py-2 rounded-md">
-      <input type="text" placeholder="需求产品/定制需求" class="w-full border border-gray-200 px-4 py-2 rounded-md">
-      <textarea rows="3" placeholder="补充说明" class="w-full border border-gray-200 px-4 py-2 rounded-md"></textarea>
-      <button type="submit" class="w-full bg-primary text-white py-3 rounded-md font-medium">提交咨询</button>
+      <input type="text" placeholder="Your Name" class="w-full border border-gray-200 px-4 py-2 rounded-md">
+      <input type="tel" placeholder="Your Phone/WeChat" class="w-full border border-gray-200 px-4 py-2 rounded-md">
+      <input type="text" placeholder="Product Required/Customization Needs" class="w-full border border-gray-200 px-4 py-2 rounded-md">
+      <textarea rows="3" placeholder="Additional Instructions" class="w-full border border-gray-200 px-4 py-2 rounded-md"></textarea>
+      <button type="submit" class="w-full bg-primary text-white py-3 rounded-md font-medium">Submit Inquiry</button>
     </form>
   </div>
 </div>
 
-<!-- 页脚 -->
+<!-- Footer -->
 <footer class="bg-gray-800 text-white pt-12 pb-6">
   <div class="container mx-auto px-4">
     <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
       <div>
-        <h4 class="text-lg font-bold mb-4">工厂直供</h4>
-        <p class="text-gray-400 mb-4">专注工业产品研发生产销售一站式服务，工厂实力雄厚，品质保障</p>
+        <h4 class="text-lg font-bold mb-4">Factory Direct</h4>
+        <p class="text-gray-400 mb-4">Specialized in one-stop service for R&D, production and sales of industrial products, strong factory strength, quality assurance</p>
       </div>
       <div>
-        <h4 class="text-lg font-bold mb-4">快速导航</h4>
+        <h4 class="text-lg font-bold mb-4">Quick Navigation</h4>
         <ul class="space-y-2 text-gray-400">
-          <li><a href="index.html" class="hover:text-white">首页</a></li>
-          <li><a href="product.html" class="hover:text-white">产品中心</a></li>
-          <li><a href="custom.html" class="hover:text-white">定制服务</a></li>
-          <li><a href="cases.html" class="hover:text-white">成功案例</a></li>
-          <li><a href="about.html" class="hover:text-white">关于我们</a></li>
+          <li><a href="index.html" class="hover:text-white">Home</a></li>
+          <li><a href="product.html" class="hover:text-white">Products</a></li>
+          <li><a href="custom.html" class="hover:text-white">Custom Services</a></li>
+          <li><a href="cases.html" class="hover:text-white">Case Studies</a></li>
+          <li><a href="about.html" class="hover:text-white">About Us</a></li>
         </ul>
       </div>
       <div>
-        <h4 class="text-lg font-bold mb-4">联系我们</h4>
+        <h4 class="text-lg font-bold mb-4">Contact Us</h4>
         <ul class="space-y-2 text-gray-400">
           <li><i class="fa fa-phone mr-2"></i> 400-123-4567</li>
           <li><i class="fa fa-envelope mr-2"></i> service@company.com</li>
-          <li><i class="fa fa-map-marker mr-2"></i> 中国生产基地</li>
+          <li><i class="fa fa-map-marker mr-2"></i> China Production Base</li>
         </ul>
       </div>
       <div>
-        <h4 class="text-lg font-bold mb-4">服务时间</h4>
-        <p class="text-gray-400">7×24小时在线服务（周一至周日）</p>
-        <button onclick="openModal()" class="mt-4 bg-secondary text-white px-4 py-2 rounded-md text-sm">立即咨询</button>
+        <h4 class="text-lg font-bold mb-4">Service Hours</h4>
+        <p class="text-gray-400">24/7 Online Service (Monday to Sunday)</p>
+        <button onclick="openModal()" class="mt-4 bg-secondary text-white px-4 py-2 rounded-md text-sm">Consult Now</button>
       </div>
     </div>
     <div class="border-t border-gray-700 pt-6 text-center text-gray-500 text-sm">
-      © 2025 工厂直供 版权所有
+      © 2025 Factory Direct. All Rights Reserved.
     </div>
   </div>
 </footer>
 
 <script>
-  // 移动端菜单
+  // Mobile Menu
   const menuBtn = document.getElementById('menuBtn');
   const mobileMenu = document.getElementById('mobileMenu');
   menuBtn.addEventListener('click', () => {
     mobileMenu.classList.toggle('hidden');
   });
 
-  // 页面切换
+  // Page Switching
   function showPage(pageId) {
     document.getElementById('homePage').classList.add('hidden');
     document.getElementById('productPage').classList.add('hidden');
@@ -611,7 +616,7 @@
     window.scrollTo(0,0);
   }
 
-  // 弹窗
+  // Modal
   function openModal() {
     document.getElementById('modal').classList.remove('hidden');
   }
@@ -619,7 +624,7 @@
     document.getElementById('modal').classList.add('hidden');
   }
 
-  // 导航绑定
+  // Navigation Binding
   document.querySelectorAll('a[href="index.html"]').forEach(el => {
     el.addEventListener('click', (e) => {
       e.preventDefault();
